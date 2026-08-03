@@ -12,6 +12,7 @@
 | Skill | 用途 | 狀態 |
 |-------|------|------|
 | [`design-prd-spec`](design-prd-spec/) | 幫設計師撰寫給前端開發參考的設計規格 PRD：功能區塊規格、排序 fallback 鏈、Edge Case、API Contract | ✅ 可用 |
+| [`design-execution`](design-execution/) | 用 AI 在 Figma 執行設計稿的標準流程：判斷平台與模式（新建 / 修改 / RWD）、載入平台規範、Token 全綁定、修改保護、內建 6 條驗收標準與 100% 綁定稽核腳本 | ✅ 可用（平台規範需依 template 自行撰寫） |
 
 ---
 
